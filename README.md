@@ -27,6 +27,10 @@ My stance: AI speeds things up, humans stay accountable. I keep ownership of arc
 
 These are the technologies I've mainly worked with. Today, thanks to AI, we're much freer in our choice of languages and frameworks: we pick the best tool for the problem, not just the one we already know.
 
+**AI**<br>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
+
 **Front-end**<br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -48,10 +52,6 @@ These are the technologies I've mainly worked with. Today, thanks to AI, we're m
 
 **Data**<br>
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-
-**AI**<br>
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 
 ---
 

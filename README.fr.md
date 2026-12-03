@@ -27,6 +27,10 @@ Mon parti pris : l'IA accélère, l'humain reste responsable. Je garde la main s
 
 Voici les technologies sur lesquelles j'ai principalement travaillé. Aujourd'hui, grâce à l'IA, on est beaucoup plus libre dans le choix des langages et des frameworks : on choisit l'outil le plus adapté au problème, pas seulement celui que l'on maîtrise déjà.
 
+**IA**<br>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
+
 **Front-end**<br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -48,10 +52,6 @@ Voici les technologies sur lesquelles j'ai principalement travaillé. Aujourd'hu
 
 **Data**<br>
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-
-**IA**<br>
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 
 ---
 
