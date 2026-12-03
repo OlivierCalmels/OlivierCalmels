@@ -2,7 +2,7 @@
 
 Développeur web full-stack. Je conçois, je construis et je livre des applications — et depuis **plus d'un an, je développe majoritairement avec l'IA**.
 
-Ce qui m'intéresse : écrire du code utile, propre et maintenable, et trouver chaque jour une meilleure façon de le produire.
+Ce qui compte pour moi, ce n'est pas le code en lui-même mais la valeur qu'il apporte : développer des produits à fort impact, qui répondent pleinement aux besoins de mes clients, internes comme externes. Le code, je le produis avec l'IA, et je cherche chaque jour une meilleure façon de le faire.
 
 ---
 
