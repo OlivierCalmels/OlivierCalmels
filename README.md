@@ -10,8 +10,8 @@ Ce qui m'intéresse : écrire du code utile, propre et maintenable, et trouver c
 
 L'IA n'est pas un gadget dans mon quotidien : c'est mon environnement de travail.
 
-- **Je développe avec Claude.** Exploration d'une base de code, conception, implémentation, revue, tests, documentation : je travaille en binôme avec Claude du premier commit à la mise en production. Je l'utilise aussi pour prototyper très vite des outils et des mini-applications interactives.
-- **Je développe avec Cursor**, avec des règles projet (`.cursor/rules`) qui donnent à l'agent le contexte, les conventions et les garde-fous du code.
+- **Cursor, tous les jours au travail.** Je l'utilise aussi bien sur des projets historiques, que nous faisons désormais évoluer avec l'IA, que sur des projets démarrés de zéro, entièrement conçus et rédigés grâce à l'IA. Des règles projet (`.cursor/rules`) donnent à l'agent le contexte, les conventions et les garde-fous du code.
+- **Claude, pour mes projets personnels et mes explorations.** C'est mon terrain d'expérimentation : je teste de nouvelles façons d'utiliser l'IA pour développer, puis je garde ce qui marche et je le partage.
 - **Je fais partie d'une équipe dont l'une des missions est d'améliorer en continu nos méthodes de développement avec l'IA** :
   - 🧩 **développement de skills** — des instructions réutilisables qui apprennent à l'agent nos manières de faire ;
   - 📐 **mise en place de bonnes pratiques** — règles d'agent, prompts partagés, conventions, découpage des tâches, relecture systématique du code généré ;
@@ -22,6 +22,8 @@ Mon parti pris : l'IA accélère, l'humain reste responsable. Je garde la main s
 ---
 
 ## 🛠️ Technologies
+
+Voici les technologies sur lesquelles j'ai principalement travaillé. Aujourd'hui, grâce à l'IA, on est beaucoup plus libre dans le choix des langages et des frameworks : on choisit l'outil le plus adapté au problème, pas seulement celui que l'on maîtrise déjà.
 
 **Front-end**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -47,6 +49,8 @@ Mon parti pris : l'IA accélère, l'humain reste responsable. Je garde la main s
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
+**Data**
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
 **IA**
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
@@ -59,16 +63,17 @@ Mon parti pris : l'IA accélère, l'humain reste responsable. Je garde la main s
 - **Qualité du code** : lisibilité d'abord, refactoring régulier, code simple plutôt que malin (j'ai notamment travaillé sur les approches *anti-if* et la réduction de la complexité conditionnelle).
 - **Tests** : tests automatisés pour sécuriser les évolutions, en particulier côté Ruby avec RSpec.
 - **Automatisation** : intégration et déploiement continus avec GitHub Actions, publication automatique sur GitHub Pages.
-- **Pratique régulière** : katas, Advent of Code, projets personnels pour tester de nouvelles bibliothèques et de nouvelles façons de travailler avec l'IA.
+- **Curiosité et formation continue** : projets personnels pour tester de nouvelles bibliothèques et de nouvelles façons de travailler avec l'IA.
 - **Partage** : documenter, transmettre, et faire progresser l'équipe autant que le code.
 
 ---
 
 ## 🌱 En ce moment
 
+- Depuis quelques mois, je me forme et je travaille sur des parties plus data science de la stack, notamment avec **Databricks**.
 - J'affine mes workflows agentiques : skills, règles projet et revues de code assistées.
 - Je prototype des applications web interactives (React + TypeScript, WebGL, réalité augmentée dans le navigateur) en binôme avec Claude.
 
 ---
 
-💬 **Parlons-en** : développement avec l'IA, skills pour agents, bonnes pratiques d'équipe, React/TypeScript ou Ruby on Rails.
+💬 **Parlons-en** : développement avec l'IA, skills pour agents, bonnes pratiques d'équipe, React/TypeScript, Ruby on Rails ou data avec Databricks.
